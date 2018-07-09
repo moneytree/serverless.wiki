@@ -2,6 +2,10 @@
 
 We added some of our CLI switches, such as `-p` for AWS publish, which are not available in the official Serverless.
 
+# What
+
+See https://github.com/moneytree/serverless/compare/v1.26.0...v1.26.0-mt for what we added.
+
 # How to sync version
 
 ```sh
