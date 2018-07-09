@@ -14,7 +14,6 @@ git push -u origin head
 
 Open PR: https://github.com/moneytree/serverless/compare/master...moneytree:pr/update-serverless
 
-Merge, then release with tag:
+Merge, then release with a new tag with `-mt` suffix:
 
-https://github.com/moneytree/serverless/releases/new?tag=v1.28.0-mt
-
+https://github.com/moneytree/serverless/releases/new?tag=v[x.y.z]-mt
